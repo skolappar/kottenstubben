@@ -72,7 +72,7 @@ h1,h2,p{margin:0}
 }
 #mal-svg{
   display:block;width:clamp(96px,17vmin,164px);height:clamp(72px,12.75vmin,123px);
-  border-radius:10px;background:var(--papper);
+  border-radius:10px;background:var(--papper);flex:none;
 }
 #mal-text{font-size:clamp(16px,2.3vmin,24px);font-weight:700;color:var(--accent-mörk);max-width:14ch;line-height:1.15}
 
